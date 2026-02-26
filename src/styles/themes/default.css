@@ -1,0 +1,13 @@
+[data-theme="default"] {
+  --primary: 99 102 241;
+  --primary-dark: 79 70 229;
+  --secondary: 248 250 252;
+  --accent: 241 245 249;
+  --text-primary: 30 41 59;
+  --text-secondary: 100 116 139;
+  --text-light: 148 163 184;
+  --bg-primary: 255 255 255;
+  --bg-secondary: 248 250 252;
+  --bg-card: 255 255 255;
+  --border: 226 232 240;
+}

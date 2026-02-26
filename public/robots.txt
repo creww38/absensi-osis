@@ -1,0 +1,16 @@
+# Robots.txt untuk Sistem Absensi Siswa
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /guru
+Disallow: /api/
+Disallow: /private/
+
+# Sitemap
+Sitemap: https://absensi.sekolah.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 10
+
+# Host
+Host: https://absensi.sekolah.com

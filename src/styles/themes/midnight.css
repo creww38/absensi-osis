@@ -1,0 +1,13 @@
+[data-theme="midnight"] {
+  --primary: 139 92 246;
+  --primary-dark: 124 58 237;
+  --secondary: 30 41 59;
+  --accent: 51 65 85;
+  --text-primary: 248 250 252;
+  --text-secondary: 203 213 225;
+  --text-light: 148 163 184;
+  --bg-primary: 15 23 42;
+  --bg-secondary: 30 41 59;
+  --bg-card: 51 65 85;
+  --border: 71 85 105;
+}

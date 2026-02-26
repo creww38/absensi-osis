@@ -1,0 +1,129 @@
+{
+  "name": "absensi-siswa-react",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "format": "prettier --write \"src/**/*.{js,jsx,ts,tsx,css,md}\"",
+    "deploy": "npm run build && firebase deploy",
+    "analyze": "source-map-explorer 'dist/**/*.js'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "clsx": "^2.0.0",
+    "date-fns": "^2.30.0",
+    "framer-motion": "^10.16.4",
+    "html5-qrcode": "^2.3.8",
+    "jsbarcode": "^3.11.6",
+    "lucide-react": "^0.309.0",
+    "postgres": "^3.4.8",
+    "quagga": "^0.12.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-helmet-async": "^2.0.4",
+    "react-hot-toast": "^2.4.1",
+    "react-intersection-observer": "^9.5.3",
+    "react-router-dom": "^6.20.0",
+    "react-use": "^17.4.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.2.0",
+    "@vitest/coverage-v8": "^0.34.6",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.54.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "postcss": "^8.4.31",
+    "prettier": "^3.1.0",
+    "tailwindcss": "^3.3.5",
+    "vite": "^5.0.0",
+    "vite-plugin-pwa": "^0.17.4",
+    "vite-plugin-svgr": "^4.0.0",
+    "vitest": "^0.34.6",
+    "@types/node": "^20.4.2",
+    "@types/jsbarcode": "^3.11.2",
+    "@types/quagga": "^0.12.5",
+    "source-map-explorer": "^2.5.3",
+    "firebase-tools": "^12.14.1",
+    "firebase": "^11.11.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "prettier-plugin-tailwindcss": "^0.2.8",
+    "vitest-axe": "^1.1.0",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/user-event": "^14.6.2",
+    "axe-core": "^4.8.0",
+    "@axe-core/react": "^4.6.3",
+    "msw": "^1.2.1",
+    "whatwg-fetch": "^3.6.2",
+    "dotenv": "^16.3.1",
+    "dotenv-expand": "^5.1.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.1.6",
+    "@types/msw": "^1.2.4",
+    "@types/whatwg-fetch": "^3.0.3",
+    "@types/date-fns": "^2.6.4",
+    "@types/clsx": "^1.1.2",
+    "@types/react-router-dom": "^5.3.3",
+    "@types/framer-motion": "^6.0.5",
+    "@types/html5-qrcode": "^2.2.5",
+    "@types/react-helmet-async": "^1.3.4",
+    "@types/react-intersection-observer": "^8.32.4",
+    "@types/react-use": "^17.3.6",
+    "@types/lucide-react": "^0.309.0",
+    "@types/postgres": "^3.4.3",
+    "@types/quagga": "^0.12.5",
+    "@types/jsbarcode": "^3.11.2",
+    "@types/html5-qrcode": "^2.2.5",
+    "@types/framer-motion": "^6.0.5",
+    "@types/react-helmet-async": "^1.3.4",
+    "@types/react-intersection-observer": "^8.32.4"
+    
+
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "absensi",
+    "barcode",
+    "siswa",
+    "sekolah",
+    "react",
+    "pwa"
+  ],
+  "author": "WEBDEVPRO",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/absensi-siswa-react.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/absensi-siswa-react/issues"
+  },
+  "homepage": "https://absensiku.com"
+}

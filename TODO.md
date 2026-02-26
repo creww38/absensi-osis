@@ -1,0 +1,2 @@
+- [x] Complete src/App.jsx to wrap the app with ThemeProvider and render AppRoutes
+- [x] Remove the Router wrapper from src/routes.jsx to avoid duplication with main.jsx

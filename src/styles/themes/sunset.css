@@ -1,0 +1,9 @@
+[data-theme="sunset"] {
+  --primary: 249 115 22;
+  --primary-dark: 234 88 12;
+  --secondary: 255 247 237;
+  --accent: 255 237 213;
+  --text-primary: 154 52 18;
+  --text-secondary: 194 65 12;
+  --text-light: 253 186 116;
+}
